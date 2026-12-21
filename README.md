@@ -2,6 +2,16 @@
 
 Skill tiếng Việt cho Codex, giúp bạn biến một ý tưởng phần mềm thành yêu cầu có thể kiểm tra. Bạn có thể dừng ở bước thảo luận hoặc đi tiếp đến bản nháp, đặc tả, kế hoạch triển khai và kế hoạch kiểm thử.
 
+## Dùng cùng [Context Guardian](https://github.com/longngyunth1337/context-guardian-skill#readme)
+
+| Bạn đang ở đâu? | Dùng trước | Sau đó |
+|---|---|---|
+| Có ý tưởng mới | `$spec-architect` để chốt phạm vi, Draft, Spec và kế hoạch kiểm thử | `$context-guardian` lưu quyết định mỗi khi cần bàn giao, kể cả giữa chừng |
+| Đổi chat, đã có `CURRENT.md` | `$context-guardian` đọc bàn giao và kiểm tra phần đang dở | Quay lại `$spec-architect` nếu còn cần sửa yêu cầu hoặc kế hoạch |
+| Đã duyệt kế hoạch và muốn viết code | Giao Codex triển khai riêng Plan 1 và chạy kiểm thử | `$context-guardian` lưu kết quả, rồi dừng để bạn tự nghiệm thu |
+
+**[Xem hướng dẫn kết hợp và các lời nhắn mẫu](docs/WORKFLOW.md)** · Từ ý tưởng đến lúc thử Plan 1, có cả cách tiếp tục khi đổi chat.
+
 ## Thử với một ý tưởng
 
 Mở thư mục repo trong Codex và gửi yêu cầu sau.
